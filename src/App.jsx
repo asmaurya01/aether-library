@@ -77,7 +77,7 @@ const loadSaved = (key, fallback) => {
 };
 
 export default function App() {
-    const checkMobile = () => typeof window !== 'undefined' && (window.innerWidth < 1024 || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent));
+  const checkMobile = () => typeof window !== 'undefined' && (window.innerWidth < 1024 || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent));
   const [isMobile, setIsMobile] = useState(checkMobile());
 
   const [darkMode, setDarkMode] = useState(() => loadSaved('aether_dark', true));
@@ -107,7 +107,8 @@ export default function App() {
   const fileInputRef = useRef(null);
 
   useEffect(() => {
-    const onResize = () => setIsMobile(window.innerWidth < 900);
+  const onResize = () => setIsMobile(checkMobile());
+
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
