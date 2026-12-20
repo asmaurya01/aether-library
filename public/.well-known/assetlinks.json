@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.aether_library_orcin.twa",
+        "sha256_cert_fingerprints": ["43:44:8C:CC:F2:4A:C1:C2:3D:F4:62:DC:88:07:F6:26:A8:70:60:2E:C3:7D:7E:03:4E:D6:27:28:66:7A:62:47"]
+      }
+    }]
