@@ -77,7 +77,9 @@ const loadSaved = (key, fallback) => {
 };
 
 export default function App() {
-  const [isMobile, setIsMobile] = useState(typeof window !== 'undefined' ? window.innerWidth < 900 : true);
+    const checkMobile = () => typeof window !== 'undefined' && (window.innerWidth < 1024 || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent));
+  const [isMobile, setIsMobile] = useState(checkMobile());
+
   const [darkMode, setDarkMode] = useState(() => loadSaved('aether_dark', true));
   const [activeTab, setActiveTab] = useState('dashboard');
   const [sidebarOpen, setSidebarOpen] = useState(true);
